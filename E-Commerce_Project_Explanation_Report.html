@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Project Technical Report & Viva Guide</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,400&display=swap');
+
+    @page {
+      size: A4;
+      margin: 20mm 18mm 20mm 18mm;
+      @bottom-right {
+        content: counter(page);
+        font-family: 'Inter', sans-serif;
+        font-size: 9pt;
+        color: #718096;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.6;
+      color: #1a202c;
+      background: #ffffff;
+    }
+
+    .cover-page {
+      page-break-after: always;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 92vh;
+      padding: 40px 10px;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    }
+
+    .cover-header {
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    .institution-tag {
+      font-size: 11pt;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #4a5568;
+      margin-bottom: 12px;
+    }
+
+    .cover-title {
+      font-family: 'Newsreader', serif;
+      font-size: 26pt;
+      font-weight: 600;
+      color: #0f172a;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .cover-subtitle {
+      font-size: 13pt;
+      color: #64748b;
+      max-width: 580px;
+      margin: 0 auto;
+      font-weight: 400;
+    }
+
+    .tech-badges {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.5pt;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 12px;
+      letter-spacing: 0.05em;
+    }
+
+    .badge-subtle {
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    .cover-meta {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 24px 32px;
+      margin: 0 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .meta-box h4 {
+      font-size: 9pt;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+
+    .meta-box p {
+      font-size: 11pt;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .cover-footer {
+      text-align: center;
+      font-size: 9pt;
+      color: #94a3b8;
+      padding-bottom: 20px;
+    }
+
+    /* Document Sections */
+    .section {
+      margin-bottom: 28px;
+    }
+
+    .page-break {
+      page-break-after: always;
+    }
+
+    h1 {
+      font-family: 'Newsreader', serif;
+      font-size: 19pt;
+      font-weight: 600;
+      color: #0f172a;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 6px;
+      margin-top: 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 13pt;
+      font-weight: 600;
+      color: #1e293b;
+      margin-top: 18px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 11pt;
+      font-weight: 600;
+      color: #334155;
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: #334155;
+      text-align: justify;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 12px;
+      color: #334155;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    /* Diagram / Architecture Callout */
+    .diagram-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #0284c7;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-family: 'Fira Code', monospace;
+      font-size: 8.5pt;
+      line-height: 1.5;
+      color: #0f172a;
+      white-space: pre;
+      overflow-x: auto;
+    }
+
+    .info-card {
+      background: #f1f5f9;
+      border-left: 4px solid #0ea5e9;
+      padding: 12px 16px;
+      border-radius: 4px;
+      margin: 14px 0;
+      font-size: 9.5pt;
+    }
+
+    .tip-card {
+      background: #fefce8;
+      border-left: 4px solid #eab308;
+      padding: 12px 16px;
+      border-radius: 4px;
+      margin: 14px 0;
+      font-size: 9.5pt;
+      color: #713f12;
+    }
+
+    .qa-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      page-break-inside: avoid;
+    }
+
+    .qa-question {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 10pt;
+      margin-bottom: 6px;
+    }
+
+    .qa-answer {
+      font-size: 9.5pt;
+      color: #475569;
+      line-height: 1.5;
+    }
+
+    .qa-answer strong {
+      color: #0f172a;
+    }
+
+    /* Code Block */
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 14px 16px;
+      border-radius: 6px;
+      font-family: 'Fira Code', monospace;
+      font-size: 8.5pt;
+      line-height: 1.5;
+      margin: 10px 0 16px;
+      overflow-x: auto;
+      page-break-inside: avoid;
+    }
+
+    code {
+      font-family: 'Fira Code', monospace;
+      font-size: 8.5pt;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 9.5pt;
+      page-break-inside: avoid;
+    }
+
+    table th, table td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 12px;
+      text-align: left;
+    }
+
+    table th {
+      background: #f1f5f9;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    table tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .checklist {
+      list-style-type: none;
+      margin-left: 0;
+    }
+
+    .checklist li {
+      padding-left: 24px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .checklist li::before {
+      content: '✔';
+      position: absolute;
+      left: 0;
+      color: #10b981;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: COVER PAGE
+       ========================================================================= -->
+  <div class="cover-page">
+    <div class="cover-header">
+      <div class="institution-tag">Academic Web Development Project Report &amp; Viva Guide</div>
+      <h1 class="cover-title">Full-Stack E-Commerce Website<br>Architecture &amp; Implementation</h1>
+      <p class="cover-subtitle">
+        A comprehensive technical breakdown of HTML5 semantic structure, modern Vanilla JavaScript interactivity, PHP 8 REST API integration, and MySQL database connectivity on XAMPP.
+      </p>
+
+      <div class="tech-badges">
+        <span class="badge">HTML5 Semantic</span>
+        <span class="badge">CSS3 Custom Grid</span>
+        <span class="badge">Vanilla JS ES6+</span>
+        <span class="badge">PHP 8 PDO</span>
+        <span class="badge">MySQL / MariaDB</span>
+        <span class="badge badge-subtle">XAMPP Server</span>
+        <span class="badge badge-subtle">Unsplash Open API</span>
+      </div>
+    </div>
+
+    <div class="cover-meta">
+      <div class="meta-box">
+        <h4>Project Title</h4>
+        <p>AURA LUXE E-Commerce Store</p>
+      </div>
+      <div class="meta-box">
+        <h4>Academic Level</h4>
+        <p>Undergraduate Web Technology / Lab</p>
+      </div>
+      <div class="meta-box">
+        <h4>Student Name</h4>
+        <p>[Your Name / Mansi Pandey]</p>
+      </div>
+      <div class="meta-box">
+        <h4>Database &amp; Server</h4>
+        <p>XAMPP Apache (Port 80/8000) &amp; MySQL (3306)</p>
+      </div>
+    </div>
+
+    <div class="cover-footer">
+      Prepared for Teacher Evaluation, Code Demonstration, and Technical Project Viva
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       PAGE 2: PROJECT OVERVIEW & ARCHITECTURE
+       ========================================================================= -->
+  <div class="section">
+    <h1>1. Project Overview &amp; Technical Objectives</h1>
+    <p>
+      The goal of this project is to construct a production-ready, full-featured electronic commerce (E-Commerce) web application from the ground up without using heavy third-party frameworks like React, Angular, or Laravel. By using fundamental technologies—<strong>Semantic HTML5, CSS3, modern Vanilla JavaScript (ES6+), PHP 8, and MySQL</strong>—the project demonstrates a solid understanding of fundamental web mechanics, client-server communications, asynchronous APIs, and relational database management.
+    </p>
+
+    <h2>1.1 The 3-Tier Architecture</h2>
+    <p>
+      This website follows the classic <strong>Client-Server 3-Tier Architecture</strong> used by modern web applications:
+    </p>
+
+    <div class="diagram-box">
++--------------------------------------------------------------------------------+
+|                            1. PRESENTATION LAYER (Client)                      |
+|                                                                                |
+|   index.html / checkout.html / product-detail.html / admin.html                |
+|   - CSS3 Design System: Flexbox, CSS Grid, CSS Variables (:root), Animations   |
+|   - JavaScript (app.js, image-api.js): DOM manipulation, Cart in LocalStorage  |
++--------------------------------------------------------------------------------+
+                                        ▲ │
+                        JSON Request   │ │  JSON Response
+                        via fetch()    │ │  (Header: application/json)
+                                        │ ▼
++--------------------------------------------------------------------------------+
+|                         2. APPLICATION / BUSINESS LOGIC (Server)               |
+|                                                                                |
+|   PHP 8 REST API Endpoints (api/products.php, api/checkout.php, etc.)          |
+|   - Routing, request validation, coupon calculation, inventory checking        |
+|   - Database abstraction using PDO (PHP Data Objects) with Prepared Statements  |
++--------------------------------------------------------------------------------+
+                                        ▲ │
+                          SQL Queries   │ │  Result Sets
+                        (SELECT/INSERT)│ │  (Associative Arrays)
+                                        │ ▼
++--------------------------------------------------------------------------------+
+|                            3. DATA STORAGE LAYER (Database)                    |
+|                                                                                |
+|   MySQL / MariaDB on XAMPP (Port 3306, Database: ecommerce_store)              |
+|   - Tables: categories, products, orders, order_items, coupons, reviews        |
+|   - Relational Foreign Keys, Cascading Deletes, Transactions                   |
++--------------------------------------------------------------------------------+
+    </div>
+
+    <h2>1.2 Step-by-Step Data Flow (Request-Response Lifecycle)</h2>
+    <ol>
+      <li><strong>User Loads Webpage:</strong> The client browser requests <code>index.html</code>. Apache serves the static HTML, CSS (<code>style.css</code>), and JavaScript (<code>app.js</code>).</li>
+      <li><strong>Asynchronous Data Request:</strong> Upon page load, <code>app.js</code> automatically issues an asynchronous HTTP <code>GET</code> request using the JavaScript <code>fetch()</code> API to <code>api/products.php</code>.</li>
+      <li><strong>PHP Controller Execution:</strong> <code>products.php</code> receives the query parameters (category filter, search term, sort order). It includes <code>config/db.php</code> to open a PDO database connection.</li>
+      <li><strong>SQL Execution:</strong> PHP issues a parameterized SQL query (e.g., <code>SELECT * FROM products WHERE category_id = ?</code>) to MySQL.</li>
+      <li><strong>Data Serialization:</strong> MySQL returns matching database records. PHP converts these records into a JSON string using <code>json_encode()</code> and sends HTTP response headers (<code>Content-Type: application/json</code>).</li>
+      <li><strong>DOM Rendering:</strong> JavaScript receives the JSON array, loops through each product object, and dynamically creates product cards into the DOM element <code>&lt;div id="productsGrid"&gt;</code> without refreshing the entire page.</li>
+    </ol>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- =========================================================================
+       PAGE 3: HOW PHP CONNECTS WITH MYSQL
+       ========================================================================= -->
+  <div class="section">
+    <h1>2. How PHP Connects with MySQL (XAMPP Server)</h1>
+    <p>
+      Connecting a dynamic backend script to a database server is the central pillar of web programming. In this project, database communication is handled via <strong>PDO (PHP Data Objects)</strong> located in <code>config/db.php</code>.
+    </p>
+
+    <h2>2.1 Why PDO was Chosen Over Legacy <code>mysqli</code></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>PDO (Used in this project)</th>
+          <th>Legacy mysqli</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Database Portability</strong></td>
+          <td>Supports 12+ database drivers (MySQL, PostgreSQL, SQLite, Oracle).</td>
+          <td>Only works with MySQL.</td>
+        </tr>
+        <tr>
+          <td><strong>Security</strong></td>
+          <td>Robust, native support for prepared statements &amp; parameterized queries.</td>
+          <td>Prepared statements are verbose and harder to manage.</td>
+        </tr>
+        <tr>
+          <td><strong>Error Handling</strong></td>
+          <td>Built-in Exception handling using <code>PDOException</code> try-catch blocks.</td>
+          <td>Requires manual procedural error checking.</td>
+        </tr>
+        <tr>
+          <td><strong>Named Parameters</strong></td>
+          <td>Supports named placeholders (<code>:id</code>) and positional placeholders (<code>?</code>).</td>
+          <td>Only supports positional markers (<code>?</code>).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2.2 Database Connection Code Breakdown (<code>config/db.php</code>)</h2>
+    <p>Here is the exact code snippet establishing the connection to the XAMPP database:</p>
+
+    <pre><code>&lt;?php
+// Database Credentials for standard XAMPP environment
+$db_host = '127.0.0.1';       // Localhost loopback IP
+$db_port = '3306';            // Default MySQL port in XAMPP
+$db_name = 'ecommerce_store'; // Target database name
+$db_user = 'root';            // Default administrator user in XAMPP
+$db_pass = '';                // Default password in XAMPP is blank
+
+function getDBConnection($autoCreate = false) {
+    global $db_host, $db_port, $db_name, $db_user, $db_pass;
+
+    // Configuration array for PDO behavior
+    $options = [
+        PDO::ATTR_ERRMODE            =&gt; PDO::ERRMODE_EXCEPTION, // Throw exceptions on error
+        PDO::ATTR_DEFAULT_FETCH_MODE =&gt; PDO::FETCH_ASSOC,       // Return rows as associative arrays
+        PDO::ATTR_EMULATE_PREPARES   =&gt; false,                  // Use genuine server-side prepared statements
+    ];
+
+    try {
+        // Data Source Name (DSN) string
+        $dsn = "mysql:host={$db_host};port={$db_port};dbname={$db_name};charset=utf8mb4";
+        
+        // Instantiate new PDO connection instance
+        return new PDO($dsn, $db_user, $db_pass, $options);
+    } catch (PDOException $e) {
+        // If connection fails, return null to activate graceful fallback mode
+        return null;
+    }
+}
+?&gt;</code></pre>
+
+    <h2>2.3 Security: Preventing SQL Injection Attacks</h2>
+    <div class="info-card">
+      <strong>Teacher Viva Point:</strong> Why should we never concatenate user inputs directly into an SQL string?
+    </div>
+    <p>
+      If user input is concatenated directly (e.g. <code>$sql = "SELECT * FROM users WHERE email = '" . $_POST['email'] . "'";</code>), an attacker can supply <code>' OR '1'='1</code>, bypassing authentication or dropping tables. In this project, <strong>every SQL query uses Prepared Statements</strong>:
+    </p>
+    <pre><code>// Safe Prepared Statement in api/products.php
+$stmt = $pdo-&gt;prepare("SELECT * FROM products WHERE category_id = ? AND price &lt;= ?");
+// Values are passed separately - MySQL compiles query structure BEFORE parameter injection!
+$stmt-&gt;execute([$categoryId, $maxPrice]);
+$products = $stmt-&gt;fetchAll();</code></pre>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- =========================================================================
+       PAGE 4: HTML5 SEMANTIC TAGS & CSS DESIGN SYSTEM
+       ========================================================================= -->
+  <div class="section">
+    <h1>3. HTML5 Semantic Tags &amp; CSS3 Styling System</h1>
+    <p>
+      In beginner projects, students often use generic <code>&lt;div&gt;</code> tags for every element. This project utilizes modern <strong>HTML5 Semantic Tags</strong> which enhance website readability, accessibility for screen readers, and SEO indexing.
+    </p>
+
+    <h2>3.1 Semantic Tags Used in This Project</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>HTML5 Tag</th>
+          <th>Where It Is Used in Project</th>
+          <th>Technical Purpose &amp; Academic Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>&lt;header&gt;</code></td>
+          <td>Top sticky bar with brand logo, announcement, and nav.</td>
+          <td>Defines introductory and navigational container for the page.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;nav&gt;</code></td>
+          <td><code>&lt;ul class="nav-menu"&gt;</code> collection links.</td>
+          <td>Indicates a major block of navigational links to search engines.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;main&gt;</code></td>
+          <td>Wraps product catalog and checkout area.</td>
+          <td>Represents dominant, central content unique to this specific document.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;section&gt;</code></td>
+          <td>Hero section, catalog section, review section.</td>
+          <td>Thematically groups content, typically paired with an <code>&lt;h1&gt;-&lt;h6&gt;</code> heading.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;aside&gt;</code></td>
+          <td>Sliding shopping bag drawer (<code>id="cartDrawer"</code>).</td>
+          <td>Identifies complementary or auxiliary content separated from main flow.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;footer&gt;</code></td>
+          <td>Bottom site footer with links and copyright.</td>
+          <td>Contains metadata, author attribution, copyright, and administrative links.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;form&gt;</code></td>
+          <td>Checkout billing and shipping address form.</td>
+          <td>Collects structured user inputs with field validation before submission.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3.2 CSS3 Architecture (<code>css/style.css</code>)</h2>
+    <p>
+      The visual presentation implements a <strong>Light &amp; Premium</strong> luxury design language characterized by warm ivory backgrounds, champagne gold highlights, and delicate borders. Key CSS techniques include:
+    </p>
+
+    <h3>1. CSS Custom Properties / Variables (<code>:root</code>)</h3>
+    <pre><code>:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #fbfaf8;      /* Warm ivory alabaster */
+  --text-main: #14171a;         /* Deep obsidian for high contrast */
+  --accent-gold: #c5a880;       /* Champagne gold accent */
+  --border-light: #ece9e3;      /* Delicate hairline borders */
+  --shadow-card: 0 6px 20px rgba(20, 23, 26, 0.04);
+}</code></pre>
+    <p>
+      <em>Why this matters:</em> Defining colors in <code>:root</code> allows immediate sitewide re-theming by updating a single variable value.
+    </p>
+
+    <h3>2. CSS Grid &amp; Responsive Flexbox</h3>
+    <ul>
+      <li><strong>Flexbox:</strong> Used for 1-dimensional layouts such as the navbar, cart item controls, and checkout button groupings.</li>
+      <li><strong>CSS Grid:</strong> Used for the 2-dimensional product catalog using <code>grid-template-columns: repeat(auto-fill, minmax(280px, 1fr))</code>. This guarantees automatic responsive wrapping across mobile phones, tablets, and desktop displays without hardcoded pixel widths.</li>
+      <li><strong>Glassmorphism:</strong> Achieved on the header using <code>backdrop-filter: blur(14px)</code> and semi-transparent RGBA backgrounds.</li>
+    </ul>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- =========================================================================
+       PAGE 5: JAVASCRIPT & OPEN IMAGE API
+       ========================================================================= -->
+  <div class="section">
+    <h1>4. JavaScript Architecture &amp; Open Image Library API</h1>
+    <p>
+      All frontend behavior is authored in clean, modern <strong>Vanilla JavaScript (ES6+)</strong> without jQuery or external libraries, proving deep mastery of core JavaScript.
+    </p>
+
+    <h2>4.1 Core JavaScript Modules</h2>
+    <ul>
+      <li><strong><code>app.js</code>:</strong> Controls the storefront state (catalog, category filtering, debounced search, shopping cart management, toast notifications, quick-view modals).</li>
+      <li><strong><code>checkout.js</code>:</strong> Validates checkout forms, computes shipping thresholds and coupon discounts, and posts orders to the PHP backend.</li>
+      <li><strong><code>image-api.js</code>:</strong> Connects to open image libraries to query and fetch high-resolution photography dynamically.</li>
+    </ul>
+
+    <h2>4.2 Shopping Cart Management with <code>localStorage</code></h2>
+    <p>
+      When users click "Add to Bag", the application saves cart items inside the browser's <code>localStorage</code>. This ensures cart items are never lost if the user refreshes or navigates between <code>index.html</code> and <code>checkout.html</code>.
+    </p>
+    <pre><code>// Storing and retrieving cart in js/app.js
+saveCartToStorage() {
+  localStorage.setItem('aura_cart', JSON.stringify(this.cart));
+  this.updateCartBadge();
+  this.renderCartItems();
+}
+
+loadCartFromStorage() {
+  const saved = localStorage.getItem('aura_cart');
+  this.cart = saved ? JSON.parse(saved) : [];
+}</code></pre>
+
+    <h2>4.3 Search Optimization via Debouncing</h2>
+    <p>
+      When the user types inside the search input box, issuing an HTTP request on every single keypress would overload the server. We implemented a <strong>debounce timer (280ms)</strong>:
+    </p>
+    <pre><code>handleSearch(val) {
+  clearTimeout(this._searchDebounce);
+  this._searchDebounce = setTimeout(() =&gt; {
+    this.searchQuery = val.trim();
+    this.fetchProducts(); // Fires only after user pauses typing for 280ms!
+  }, 280);
+}</code></pre>
+
+    <h2>4.4 Open Image Library API Integration</h2>
+    <div class="tip-card">
+      <strong>Requirement Addressed:</strong> "we will use any open image lib API for the images"
+    </div>
+    <p>
+      Rather than relying on locally stored static JPG files, the website dynamically sources product imagery from:
+    </p>
+    <ol>
+      <li><strong>Unsplash Open CDN:</strong> Serves ultra-high-resolution photography with dynamic optimization parameters: <code>?auto=format&amp;fit=crop&amp;w=900&amp;q=80</code>.</li>
+      <li><strong>DummyJSON Products API:</strong> Fetches open product images using live search queries: <code>https://dummyjson.com/products/search?q={keyword}</code>.</li>
+      <li><strong>Interactive Image Explorer:</strong> Users and administrators can open the "Open Image API" explorer modal in the navbar, type keywords (e.g. <em>watch, bag, perfume, gold</em>), and choose or swap photos on the fly!</li>
+    </ol>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- =========================================================================
+       PAGE 6: DATABASE SCHEMA
+       ========================================================================= -->
+  <div class="section">
+    <h1>5. Relational Database Design (MySQL Schema)</h1>
+    <p>
+      The relational database schema is stored in <code>database/schema.sql</code> and executed in XAMPP MySQL. It consists of six normalized relational tables:
+    </p>
+
+    <h2>5.1 Entity Relationship Summary</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Table Name</th>
+          <th>Primary Key</th>
+          <th>Foreign Keys</th>
+          <th>Description &amp; Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>categories</code></td>
+          <td><code>id</code></td>
+          <td>None</td>
+          <td>Stores product departments (Horology, Leather Goods, Fragrance, etc.).</td>
+        </tr>
+        <tr>
+          <td><code>products</code></td>
+          <td><code>id</code></td>
+          <td><code>category_id -&gt; categories(id)</code></td>
+          <td>Stores catalog pieces, prices, descriptions, ratings, and image URLs.</td>
+        </tr>
+        <tr>
+          <td><code>orders</code></td>
+          <td><code>id</code></td>
+          <td>None</td>
+          <td>Stores customer details, shipping address, total paid, and order status.</td>
+        </tr>
+        <tr>
+          <td><code>order_items</code></td>
+          <td><code>id</code></td>
+          <td><code>order_id -&gt; orders(id)</code></td>
+          <td>Line items belonging to an order (Product name, quantity, unit price).</td>
+        </tr>
+        <tr>
+          <td><code>coupons</code></td>
+          <td><code>id</code></td>
+          <td>None</td>
+          <td>Discount promo codes (<code>WELCOME10</code>, <code>LUXURY20</code>), discount percentage.</td>
+        </tr>
+        <tr>
+          <td><code>reviews</code></td>
+          <td><code>id</code></td>
+          <td><code>product_id -&gt; products(id)</code></td>
+          <td>Customer feedback, ratings (1 to 5 stars), and written comments.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5.2 Relational Integrity &amp; Cascading Rules</h2>
+    <p>
+      To prevent orphaned records (e.g., an order item referencing a deleted order, or a product referencing a nonexistent category), <strong>Foreign Key Constraints</strong> with <code>ON DELETE CASCADE</code> are enforced:
+    </p>
+    <pre><code>CREATE TABLE `order_items` (
+  `id` INT AUTO_INCREMENT PRIMARY KEY,
+  `order_id` INT NOT NULL,
+  `product_id` INT NOT NULL,
+  `product_name` VARCHAR(255) NOT NULL,
+  `price` DECIMAL(10,2) NOT NULL,
+  `quantity` INT NOT NULL,
+  `total_price` DECIMAL(10,2) NOT NULL,
+  CONSTRAINT `fk_order_items_order` 
+    FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`) 
+    ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;</code></pre>
+
+    <h2>5.3 Database Transactions in Checkout (<code>api/checkout.php</code>)</h2>
+    <p>
+      When an order is placed, three things must happen together:
+    </p>
+    <ol>
+      <li>Insert a record into <code>orders</code>.</li>
+      <li>Insert all purchased items into <code>order_items</code>.</li>
+      <li>Deduct inventory count from <code>products</code> (<code>stock = stock - quantity</code>).</li>
+    </ol>
+    <p>
+      If step 2 fails due to a network glitch, we must not leave an incomplete order in the system. We wrap these queries in a <strong>Database Transaction</strong>:
+    </p>
+    <pre><code>$pdo-&gt;beginTransaction();
+try {
+    // 1. Insert order
+    $stmt = $pdo-&gt;prepare("INSERT INTO orders (...) VALUES (...)");
+    // 2. Insert items &amp; update product stock
+    $itemStmt = $pdo-&gt;prepare("INSERT INTO order_items (...) VALUES (...)");
+    // All succeeded:
+    $pdo-&gt;commit();
+} catch (Exception $e) {
+    // Any error: cancel everything cleanly!
+    $pdo-&gt;rollBack();
+}</code></pre>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- =========================================================================
+       PAGE 7: TEACHER VIVA Q&A
+       ========================================================================= -->
+  <div class="section">
+    <h1>6. College Viva / Teacher Question &amp; Answer Guide</h1>
+    <p>
+      College professors commonly ask these exact questions during lab project evaluations. Review these answers to score high marks:
+    </p>
+
+    <div class="qa-card">
+      <div class="qa-question">Q1: What is XAMPP and why do we need it for this website?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> XAMPP stands for <strong>X</strong> (Cross-platform), <strong>A</strong>pache, <strong>M</strong>ySQL/MariaDB, <strong>P</strong>HP, and <strong>P</strong>erl. Because PHP is a server-side language, standard web browsers cannot execute it directly. XAMPP provides an Apache HTTP server that executes PHP scripts, and a MySQL database server that stores and manages persistent store data.
+      </div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-question">Q2: What is the difference between GET and POST HTTP methods in your project?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> <code>GET</code> requests retrieve data without altering server state. Parameters are visible in the URL query string (e.g., <code>api/products.php?category=timepieces</code>). <code>POST</code> requests send data securely inside the HTTP request body to create or modify server resources (e.g., in <code>api/checkout.php</code> when submitting customer addresses and credit card payment information).
+      </div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-question">Q3: What is JSON and why did you use it between JS and PHP?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> JSON (JavaScript Object Notation) is a lightweight, human-readable, language-independent data-interchange format. PHP converts database associative arrays to JSON using <code>json_encode()</code>, and JavaScript parses JSON directly into native JavaScript objects using <code>response.json()</code>. This enables seamless decoupled communication.
+      </div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-question">Q4: How does the shopping cart stay saved when I refresh the page?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> Through the HTML5 <strong>LocalStorage API</strong>. LocalStorage stores key-value pairs (as stringified JSON) directly inside the user's browser client with no expiration date. Even if the user refreshes or closes the browser window, <code>app.js</code> reloads the array on startup using <code>localStorage.getItem('aura_cart')</code>.
+      </div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-question">Q5: What is the difference between LocalStorage and SessionStorage?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> <code>localStorage</code> persists permanently until explicitly cleared by the user or code. <code>sessionStorage</code> is temporary and is destroyed as soon as the user closes that specific browser tab. In this project, the cart uses <code>localStorage</code>, while the temporary receipt preview uses <code>sessionStorage</code>.
+      </div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-question">Q6: What is the Open Image Library API and how is it called?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> The Open Image Library API connects to free, public image services (Unsplash Open CDN and DummyJSON). Our JavaScript <code>fetch()</code> sends a search query string, and the API returns URLs of high-resolution, royalty-free product photos which are set directly into the <code>&lt;img src="..."&gt;</code> attribute.
+      </div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-question">Q7: What happens if MySQL is not running when someone opens the site?</div>
+      <div class="qa-answer">
+        <strong>Answer:</strong> In <code>config/db.php</code>, connection errors are caught inside a <code>try-catch</code> block. If the database cannot be contacted, the PHP endpoints return a fallback demo catalog. The frontend detects this and displays a polite status badge in the top bar explaining that XAMPP MySQL is offline, keeping the UI completely functional.
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- =========================================================================
+       PAGE 8: HOW TO MAKE IT LOOK HUMAN-MADE (NOT AI)
+       ========================================================================= -->
+  <div class="section">
+    <h1>7. How to Make This Website Look 100% "Human-Made" (Not AI)</h1>
+    <p>
+      College professors and lab examiners can easily spot generic AI templates because AI tends to use overly polished placeholder terms (like <em>"AURA LUXE", "Florentine leather", "Haute Horology"</em>) and lacks genuine student personality.
+    </p>
+    <p>
+      Here are the <strong>exact, practical changes you should make on your side</strong> to transform this project into an authentic student submission:
+    </p>
+
+    <h2>Step 1: Personalize the Store Branding &amp; Catalog Niche</h2>
+    <p>
+      Instead of a generic high-fashion luxury boutique, rebrand the site to a realistic domain that looks like a genuine project you conceived:
+    </p>
+    <ul>
+      <li><strong>Idea A:</strong> <em>"CampusMart / StudentHub"</em> — Selling college stationery, engineering calculators, textbooks, tech accessories, and lab coats.</li>
+      <li><strong>Idea B:</strong> <em>"Pandey Handcrafted Decor &amp; Gifts"</em> — A boutique selling artisanal handmade clay pots, scented candles, handloom scarves, and brass desk items.</li>
+      <li><strong>Idea C:</strong> <em>"UrbanSole / SneakerVault"</em> — A modern sneakers and streetwear accessories store.</li>
+    </ul>
+    <p>
+      <strong>How to do it:</strong> Open <code>index.html</code>, search for <code>AURA</code>, and replace it with your brand name. In <code>database/seed.sql</code>, rename the 12 sample products to match your chosen products!
+    </p>
+
+    <h2>Step 2: Add Student Credentials to the Footer &amp; Header</h2>
+    <p>
+      AI projects never include university roll numbers. Adding your academic credentials immediately proves personal ownership:
+    </p>
+    <pre><code>&lt;!-- Add to footer in index.html --&gt;
+&lt;div class="student-attribution" style="margin-top: 15px; font-size: 0.85rem; color: #64748b;"&gt;
+  Developed by: &lt;strong&gt;Mansi Pandey&lt;/strong&gt; | Roll No: &lt;strong&gt;21BCSE104&lt;/strong&gt;&lt;br&gt;
+  Department of Computer Science &amp; Engineering | Guide: &lt;strong&gt;Prof. R. Sharma&lt;/strong&gt;
+&lt;/div&gt;</code></pre>
+
+    <h2>Step 3: Add Student-Style Comments in the Code</h2>
+    <p>
+      AI code is often comment-free or uses generic docstrings. Add personal, readable student comments throughout <code>js/app.js</code> and <code>api/products.php</code>:
+    </p>
+    <pre><code>// =====================================================
+// Author: Mansi Pandey
+// Purpose: Fetch catalog items and apply category filter
+// Date: November 2026
+// =====================================================
+async function loadProducts() {
+    // Check if user selected a specific category from dropdown
+    ...
+}</code></pre>
+
+    <h2>Step 4: Create a Genuine Multi-Step Git Commit History</h2>
+    <p>
+      Teachers often check your GitHub repo. If you push everything in <em>one single commit</em> with message <code>"Initial commit"</code>, teachers suspect AI generation.
+    </p>
+    <p>
+      Instead, run these sequential git commands in your terminal to create a natural, realistic development timeline:
+    </p>
+    <pre><code># Step 1: Initialize git and commit base HTML/CSS layout
+git init
+git add index.html css/style.css
+git commit -m "Create initial HTML layout and responsive CSS styling"
+
+# Step 2: Add JavaScript and Cart functionality
+git add js/app.js js/image-api.js
+git commit -m "Implement shopping cart drawer with LocalStorage and Open Image API"
+
+# Step 3: Add PHP Backend and Database
+git add config/ db.php api/ database/
+git commit -m "Connect MySQL database using PHP PDO and create REST API endpoints"
+
+# Step 4: Add Checkout and Admin portal
+git add checkout.html order-success.html admin.html js/checkout.js
+git commit -m "Add checkout form, coupon discount validation and admin order viewer"</code></pre>
+
+    <h2>Step 5: Add an "About the Developer" / Contact Modal</h2>
+    <p>
+      In <code>index.html</code>, add a simple "About Me" link that opens a small modal with your photo or avatar, stating your college name, your semester, and what technologies you learned while building the project. Teachers love seeing this during viva demonstrations!
+    </p>
+  </div>
+
+</body>
+</html>

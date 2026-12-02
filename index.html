@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA LUXE — Curated Modern Luxury & Fine Essentials</title>
+  <meta name="description" content="Discover AURA LUXE. Masterfully crafted chronometers, artisanal leather goods, fine fragrances, and sculptural home accents.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar with XAMPP DB Status -->
+  <div class="top-announcement">
+    <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center;">
+      <span>Complimentary Worldwide Delivery on Orders Over $150</span>
+      <span class="db-pill" id="dbStatusPill">
+        <span class="dot"></span>
+        <span>Checking Database...</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Primary Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">AURA</span>
+        <span class="brand-sub">LUXE BOUTIQUE</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-menu">
+        <li><a href="#catalog" class="nav-link active" onclick="Store.filterCategory('all')">All Collections</a></li>
+        <li><a href="#catalog" class="nav-link" onclick="Store.filterCategory('timepieces')">Timepieces</a></li>
+        <li><a href="#catalog" class="nav-link" onclick="Store.filterCategory('leather-goods')">Leather Goods</a></li>
+        <li><a href="#catalog" class="nav-link" onclick="Store.filterCategory('fragrance')">Fragrance</a></li>
+        <li><a href="#catalog" class="nav-link" onclick="Store.filterCategory('modern-living')">Living & Decor</a></li>
+        <li><a href="#catalog" class="nav-link" onclick="Store.filterCategory('fine-jewelry')">Jewelry</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Open Image API Explorer Button -->
+        <button class="btn-open-api-modal" onclick="Store.openImageSwapModal()" title="Explore open photography via Unsplash / Open Image API">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          <span>Open Image API</span>
+        </button>
+
+        <!-- Admin Concierge Link -->
+        <a href="admin.html" class="action-btn" title="Admin Concierge & Database Orders">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+        </a>
+
+        <!-- Shopping Bag Trigger -->
+        <button class="action-btn" id="cartBtn" onclick="Store.openCart()" aria-label="Shopping Bag">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count" id="cartBadge">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span>Haute Craftsmanship & Design</span>
+        </div>
+        <h1 class="hero-title">Timeless Objects for the <em>Discerning</em> Aesthetic.</h1>
+        <p class="hero-desc">
+          A minimalist curation of fine horology, hand-stitched Florentine leather, and bespoke sensory fragrances crafted for enduring elegance.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#catalog" class="btn-primary">
+            Explore Curated Collection &rarr;
+          </a>
+          <button class="btn-secondary" onclick="Store.openImageSwapModal()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            Browse Open Image API
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-featured">
+          <div class="hero-img-wrap">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Kronos Bauhaus Chronometer" />
+            <div class="hero-badge-overlay">Autumn Horizon Signature</div>
+          </div>
+          <div class="hero-card-footer">
+            <div class="hero-card-info">
+              <h4>Kronos Bauhaus Automatic</h4>
+              <p>Double-domed sapphire & brushed 316L steel</p>
+            </div>
+            <div class="hero-card-price">$385.00</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Storefront Main Catalog -->
+  <main class="container storefront-section" id="catalog">
+    
+    <div class="section-head">
+      <span class="section-subtitle">Curated Catalog</span>
+      <h2 class="section-title">The Seasonal Collection</h2>
+    </div>
+
+    <!-- Controls Bar: Search, Sort & Categories -->
+    <div class="controls-bar">
+      
+      <div class="controls-row-top">
+        <!-- Live Search -->
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="storeSearchInput" class="search-input" placeholder="Search by piece name, category, or note..." oninput="Store.handleSearch(this.value)">
+        </div>
+
+        <!-- Sort & Counter -->
+        <div class="sort-and-meta">
+          <span class="catalog-counter" id="catalogCounter">Loading pieces...</span>
+          <select class="sort-select" onchange="Store.handleSort(this.value)">
+            <option value="newest">Sort: Featured & Newest</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+            <option value="popular">Most Popular</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="category-pills" id="categoryPills">
+        <button class="cat-pill active">All Collections</button>
+      </div>
+
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="productsGrid"></div>
+
+  </main>
+
+  <!-- Shopping Bag Sliding Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag Drawer">
+    <div class="cart-header">
+      <h3>Shopping Bag</h3>
+      <button class="btn-close-cart" onclick="Store.closeCart()" aria-label="Close Bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="shipping-meter">
+      <div class="shipping-text" id="shippingMeterText">
+        Add <strong>$150.00</strong> more for complimentary shipping.
+      </div>
+      <div class="shipping-progress-bar">
+        <div class="shipping-progress-fill" id="shippingMeterFill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items Scroll List -->
+    <div class="cart-items-wrap" id="cartItemsContainer"></div>
+
+    <!-- Cart Footer with Totals -->
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Estimated Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span>Total</span>
+        <span id="cartTotal" style="color: var(--accent-gold);">$0.00</span>
+      </div>
+      <button class="cart-btn-checkout" onclick="Store.proceedToCheckout()">
+        Proceed to Checkout &rarr;
+      </button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quickViewModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="Store.closeModal('quickViewModal')" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- Open Image Library API Explorer Modal -->
+  <div class="modal-backdrop" id="imageApiModal">
+    <div class="modal-card image-api-card">
+      <button class="modal-close-btn" onclick="Store.closeModal('imageApiModal')" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <div class="image-api-header">
+        <h3>Open Image Library API Explorer</h3>
+        <p>
+          Search any aesthetic product photography via the Open Image API (Unsplash & DummyJSON open endpoints). Click any image to test or assign it.
+        </p>
+      </div>
+
+      <div class="image-api-search-row">
+        <input type="text" id="imageApiSearchInput" class="form-input" placeholder="e.g. watch, perfume, leather bag, sunglasses, ring, marble lamp..." value="luxury">
+        <button class="btn-primary" onclick="Store.searchOpenImageAPI(document.getElementById('imageApiSearchInput').value)">
+          Search API
+        </button>
+      </div>
+
+      <div class="image-api-grid" id="imageApiGrid"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <h4>AURA LUXE</h4>
+          <p>
+            An exquisite synthesis of contemporary design and timeless craft. Serving global clientele with precision-curated lifestyle essentials.
+          </p>
+          <div style="margin-top: 16px;">
+            <a href="admin.html" style="font-size: 0.82rem; color: var(--accent-gold); text-decoration: underline;">
+              &rarr; Open Admin Concierge & MySQL Logs
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Collections</h5>
+          <ul>
+            <li><a href="#catalog" onclick="Store.filterCategory('timepieces')">Timepieces</a></li>
+            <li><a href="#catalog" onclick="Store.filterCategory('leather-goods')">Leather Goods</a></li>
+            <li><a href="#catalog" onclick="Store.filterCategory('fragrance')">Haute Fragrance</a></li>
+            <li><a href="#catalog" onclick="Store.filterCategory('modern-living')">Living & Decor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Concierge</h5>
+          <ul>
+            <li><a href="checkout.html">Checkout Bag</a></li>
+            <li><a href="#" onclick="Store.openImageSwapModal(); return false;">Open Image API Explorer</a></li>
+            <li><a href="api/setup_db.php?format=html" target="_blank">1-Click DB Setup (XAMPP)</a></li>
+            <li><a href="admin.html">Order Management</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Private Privilege</h5>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 12px;">
+            Apply code <strong>WELCOME10</strong> at checkout for 10% off your initial order.
+          </p>
+          <div style="display: inline-block; padding: 4px 10px; background: var(--bg-tertiary); border-radius: var(--radius-sm); font-size: 0.75rem; font-family: monospace;">
+            COUPON: LUXURY20
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 AURA LUXE BOUTIQUE. Powered by Static HTML, Vanilla JS, PHP 8 & MySQL (XAMPP).</div>
+        <div>All imagery served via Open Image API & Unsplash Open CDN.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/image-api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

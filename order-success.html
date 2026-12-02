@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed — AURA LUXE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    @media print {
+      body * { visibility: hidden; }
+      .success-container, .success-container * { visibility: visible; }
+      .success-container { position: absolute; left: 0; top: 0; width: 100%; box-shadow: none; border: none; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header no-print">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">AURA</span>
+        <span class="brand-sub">LUXE BOUTIQUE</span>
+      </a>
+      <a href="index.html" class="btn-secondary" style="font-size: 0.84rem; padding: 8px 18px;">
+        &larr; Return to Store
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="success-container">
+      <div class="success-check-icon">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+
+      <h1 style="font-family: var(--font-heading); font-size: 2.1rem; margin-bottom: 8px;">Order Confirmed</h1>
+      <p style="color: var(--text-muted); font-size: 0.95rem;">
+        Thank you for choosing AURA LUXE. Your order has been registered in the database and is being packaged by our concierge team.
+      </p>
+
+      <div class="receipt-box" id="receiptContent">
+        <div style="text-align: center; color: var(--text-muted);">Loading receipt...</div>
+      </div>
+
+      <div class="no-print" style="display: flex; gap: 14px; justify-content: center; margin-top: 24px;">
+        <button class="btn-secondary" onclick="window.print()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          Print Receipt
+        </button>
+        <a href="index.html" class="btn-primary">
+          Continue Exploring &rarr;
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const orderNumber = urlParams.get('order_number');
+      const box = document.getElementById('receiptContent');
+
+      let order = null;
+
+      // 1. Check live XAMPP MySQL database first if order_number is present
+      if (orderNumber) {
+        try {
+          const resp = await fetch(`api/orders.php?order_number=${encodeURIComponent(orderNumber)}`);
+          if (resp.ok) {
+            const data = await resp.json();
+            if (data.status === 'success' && data.data) {
+              order = data.data;
+            }
+          }
+        } catch (e) {}
+      }
+
+      // 2. Fallback to sessionStorage for instant load or offline receipt
+      if (!order) {
+        try {
+          const stored = sessionStorage.getItem('aura_last_order');
+          if (stored) {
+            const parsed = JSON.parse(stored);
+            if (!orderNumber || parsed.order_number === orderNumber) {
+              order = parsed;
+            }
+          }
+        } catch (e) {}
+      }
+
+      if (!order) {
+        box.innerHTML = `
+          <div style="text-align:center;">
+            <strong>Order #${orderNumber || 'AURA-NEW'}</strong>
+            <p>Order registered successfully.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const isMysql = order.source === 'mysql' || (order.id && order.order_status && order.order_status !== 'Pending Sync');
+      const dbBadge = isMysql
+        ? `<span class="badge-tag" style="display:inline-block; margin-top:4px; background:#e8f5e9; color:#2e7d32;">✓ Saved in XAMPP MySQL</span>`
+        : `<span class="badge-tag gold" style="display:inline-block; margin-top:4px;">Pending XAMPP MySQL Sync</span>`;
+
+      box.innerHTML = `
+        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--border-light); padding-bottom: 12px; margin-bottom: 16px;">
+          <div>
+            <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-gold); font-weight: 700;">Order Reference</div>
+            <div style="font-family: monospace; font-size: 1.15rem; font-weight: 700; color: var(--text-main);">${order.order_number}</div>
+          </div>
+          <div style="text-align: right; font-size: 0.8rem; color: var(--text-muted);">
+            <div>${order.created_at || new Date().toLocaleString()}</div>
+            ${dbBadge}
+          </div>
+        </div>
+
+        <div style="margin-bottom: 16px; font-size: 0.88rem;">
+          <div><strong>Recipient:</strong> ${order.customer_name}</div>
+          <div><strong>Email:</strong> ${order.customer_email}</div>
+          ${order.shipping_address ? `<div><strong>Shipping:</strong> ${order.shipping_address}${order.city ? ', ' + order.city : ''} ${order.postal_code || ''}</div>` : ''}
+        </div>
+
+        <div style="border-top: 1px solid var(--border-light); padding-top: 12px;">
+          ${(order.items || []).map(i => `
+            <div style="display: flex; justify-content: space-between; font-size: 0.86rem; margin-bottom: 6px;">
+              <span>${i.product_name || i.name} &times; ${i.quantity}</span>
+              <span style="font-weight: 600;">$${parseFloat(i.total_price || (i.price * i.quantity)).toFixed(2)}</span>
+            </div>
+          `).join('')}
+        </div>
+
+        <div style="border-top: 1px dashed var(--border-light); margin-top: 12px; padding-top: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 0.86rem;">
+          <div style="display: flex; justify-content: space-between; color: var(--text-muted);">
+            <span>Subtotal</span>
+            <span>$${parseFloat(order.subtotal).toFixed(2)}</span>
+          </div>
+          ${order.discount_amount > 0 ? `
+            <div style="display: flex; justify-content: space-between; color: #2e7d32;">
+              <span>Privilege Discount</span>
+              <span>-$${parseFloat(order.discount_amount).toFixed(2)}</span>
+            </div>
+          ` : ''}
+          <div style="display: flex; justify-content: space-between; color: var(--text-muted);">
+            <span>Shipping</span>
+            <span>${parseFloat(order.shipping_fee) === 0 ? 'Free' : '$' + parseFloat(order.shipping_fee).toFixed(2)}</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 1.1rem; color: var(--text-main); margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--border-light);">
+            <span>Total</span>
+            <span style="color: var(--accent-gold);">$${parseFloat(order.total_amount).toFixed(2)}</span>
+          </div>
+        </div>
+      `;
+    });
+  </script>
+</body>
+</html>

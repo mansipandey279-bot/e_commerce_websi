@@ -1,0 +1,331 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+5 0 obj
+<< /Length 2649 >>
+stream
+q 0.8 0.85 0.92 RG 1.5 w 0.98 0.99 1.0 rg 48.00 50.00 499.28 741.89 re B Q
+q 0.02 0.45 0.7 rg BT /F2 9 Tf 78.00 726.89 Td (COLLEGE PRACTICAL & VIVA PREPARATION GUIDE) Tj ET Q
+q 0.06 0.1 0.2 rg BT /F2 22 Tf 78.00 692.89 Td (E-Commerce Website Viva Q&A) Tj ET Q
+q 0.35 0.42 0.52 rg BT /F1 12 Tf 78.00 668.89 Td (Fundamentals, Code Locations, MySQL Connection, IDs & APIs) Tj ET Q
+q 0.82 0.86 0.9 RG 1 w 78.00 644.89 m 517.28 644.89 l S Q
+q 0.1 0.15 0.25 rg BT /F2 10 Tf 78.00 616.89 Td (What Is Inside This Guide \(Easy Language Answers\):) Tj ET Q
+q 0.2 0.25 0.35 rg BT /F1 9.2 Tf 86.00 598.89 Td (?  1. Complete File Map: Exact file path for every website feature) Tj ET Q
+q 0.2 0.25 0.35 rg BT /F1 9.2 Tf 86.00 582.89 Td (?  2. HTML5 & CSS3 Fundamentals: Semantic tags, Grid, Flexbox, :root, Print CSS) Tj ET Q
+q 0.2 0.25 0.35 rg BT /F1 9.2 Tf 86.00 566.89 Td (?  3. JavaScript Features: fetch\(\), async/await, Debounced Search, LocalStorage) Tj ET Q
+q 0.2 0.25 0.35 rg BT /F1 9.2 Tf 86.00 550.89 Td (?  4. MySQL & PDO Connection: How PHP connects, where 'id' comes from, Transactions) Tj ET Q
+q 0.2 0.25 0.35 rg BT /F1 9.2 Tf 86.00 534.89 Td (?  5. REST API & Security: JSON, GET vs POST, SQL Injection, Server-side Totals) Tj ET Q
+q 0.2 0.25 0.35 rg BT /F1 9.2 Tf 86.00 518.89 Td (?  32 Structured Viva Questions & Clear Answers Ready for Examiner Questions) Tj ET Q
+q 0.75 0.8 0.88 RG 1 w 1.0 1.0 1.0 rg 78.00 120.00 439.28 135.00 re B Q
+q 0.4 0.45 0.55 rg BT /F2 8.0 Tf 93.00 233.00 Td (PROJECT:) Tj ET Q
+q 0.08 0.12 0.22 rg BT /F1 8.5 Tf 173.00 233.00 Td (AURA LUXE E-Commerce Website \(Static HTML/CSS/JS + PHP + MySQL\)) Tj ET Q
+q 0.4 0.45 0.55 rg BT /F2 8.0 Tf 93.00 211.00 Td (DATABASE:) Tj ET Q
+q 0.08 0.12 0.22 rg BT /F1 8.5 Tf 173.00 211.00 Td (XAMPP MySQL / MariaDB \(ecommerce_store, 6 Relational Tables\)) Tj ET Q
+q 0.4 0.45 0.55 rg BT /F2 8.0 Tf 93.00 189.00 Td (API LAYER:) Tj ET Q
+q 0.08 0.12 0.22 rg BT /F1 8.5 Tf 173.00 189.00 Td (PHP 8 PDO REST Endpoints in /api/*.php \(JSON format\)) Tj ET Q
+q 0.4 0.45 0.55 rg BT /F2 8.0 Tf 93.00 167.00 Td (IMAGE API:) Tj ET Q
+q 0.08 0.12 0.22 rg BT /F1 8.5 Tf 173.00 167.00 Td (Unsplash Open CDN & DummyJSON Open Product Library) Tj ET Q
+q 0.4 0.45 0.55 rg BT /F2 8.0 Tf 93.00 145.00 Td (PURPOSE:) Tj ET Q
+q 0.08 0.12 0.22 rg BT /F1 8.5 Tf 173.00 145.00 Td (Easy-to-explain Viva Voce Reference for College Evaluation) Tj ET Q
+q 0.45 0.5 0.6 rg BT /F1 8.5 Tf 143.00 75.00 Td (Tip: Read Section 1 \(File Map\) first before entering your Viva!) Tj ET Q
+q 0.5 0.5 0.5 rg 0.75 w 48.0 36 m 547.28 36 l S BT /F1 8 Tf 48.0 24 Td (AURA LUXE E-Commerce Architecture Report  |  Page 1 of 6) Tj ET Q
+
+endstream
+endobj
+6 0 obj
+<< /Length 5457 >>
+stream
+q 0.06 0.09 0.16 rg BT /F2 20 Tf 48.00 781.89 Td (1. Complete Project File Map \(Where Every Feature Lives\)) Tj ET Q
+q 0.1 0.1 0.1 RG 1.5 w 48.00 767.89 m 547.28 767.89 l S Q
+q 0.2 0.24 0.3 rg BT /F1 9.5 Tf 48.00 749.89 Td (Teachers very often point at a feature on the screen and ask: 'Which file handles this?' Memorize this) Tj ET Q
+q 0.2 0.24 0.3 rg BT /F1 9.5 Tf 48.00 736.39 Td (quick table so you can open the exact file in seconds.) Tj ET Q
+q 0.75 0.8 0.85 RG 1 w 0.92 0.94 0.97 rg 48.00 700.89 499.28 18.00 re B Q
+q 0.1 0.15 0.25 rg BT /F2 8.5 Tf 54.00 705.89 Td (Feature / Module) Tj ET Q
+q 0.1 0.15 0.25 rg BT /F2 8.5 Tf 199.00 705.89 Td (Frontend File\(s\)) Tj ET Q
+q 0.1 0.15 0.25 rg BT /F2 8.5 Tf 364.00 705.89 Td (Backend / DB File\(s\)) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.98 0.99 1.0 rg 48.00 682.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 687.89 Td (Storefront & Product Grid) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 687.89 Td (index.html, js/app.js) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 687.89 Td (api/products.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 1.0 1.0 1.0 rg 48.00 664.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 669.89 Td (Category Filter Pills) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 669.89 Td (index.html, js/app.js) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 669.89 Td (api/categories.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.98 0.99 1.0 rg 48.00 646.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 651.89 Td (Live Search & Sorting) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 651.89 Td (index.html, js/app.js) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 651.89 Td (api/products.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 1.0 1.0 1.0 rg 48.00 628.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 633.89 Td (Shopping Bag Drawer \(Cart\)) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 633.89 Td (index.html, js/app.js) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 633.89 Td (Browser localStorage) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.98 0.99 1.0 rg 48.00 610.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 615.89 Td (Product Detail & Reviews) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 615.89 Td (product-detail.html) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 615.89 Td (api/products.php?id=...) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 1.0 1.0 1.0 rg 48.00 592.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 597.89 Td (Open Image Library Search) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 597.89 Td (js/image-api.js, index.html) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 597.89 Td (api/image_search.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.98 0.99 1.0 rg 48.00 574.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 579.89 Td (Checkout & Coupon Check) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 579.89 Td (checkout.html, js/checkout.js) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 579.89 Td (api/coupons.php, api/checkout.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 1.0 1.0 1.0 rg 48.00 556.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 561.89 Td (Order Receipt / Invoice) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 561.89 Td (order-success.html) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 561.89 Td (api/orders.php?order_number=...) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.98 0.99 1.0 rg 48.00 538.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 543.89 Td (Admin Add Product & Orders) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 543.89 Td (admin.html, js/image-api.js) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 543.89 Td (api/products.php, api/orders.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 1.0 1.0 1.0 rg 48.00 520.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 525.89 Td (MySQL Connection & Auto-Setup) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 525.89 Td (api/status.php \(indicator\)) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 525.89 Td (config/db.php, database/schema.sql) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.98 0.99 1.0 rg 48.00 502.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 507.89 Td (Sample Products & Coupons) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 507.89 Td (js/app.js \(offline fallback\)) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 507.89 Td (database/seed.sql, api/setup_db.php) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 1.0 1.0 1.0 rg 48.00 484.89 499.28 18.00 re B Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 54.00 489.89 Td (Light & Premium UI Design) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 199.00 489.89 Td (css/style.css) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 8.0 Tf 364.00 489.89 Td (Google Fonts + CSS Variables) Tj ET Q
+q 0.85 0.88 0.92 RG 1 w 0.95 0.97 0.99 rg 48.00 411.39 499.28 61.50 re B Q
+q 0.02 0.52 0.78 rg 48.00 411.39 4.00 61.50 re f Q
+q 0.05 0.15 0.3 rg BT /F2 9.5 Tf 62.00 458.89 Td (Quick Viva Tip: How Everything Connects) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 9.0 Tf 62.00 444.89 Td (HTML builds the structure, CSS makes it look clean and premium, JavaScript handles clicks and sends) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 9.0 Tf 62.00 432.39 Td (requests using fetch\(\), PHP processes the request and talks to MySQL using PDO, and MySQL saves or) Tj ET Q
+q 0.2 0.25 0.32 rg BT /F1 9.0 Tf 62.00 419.89 Td (returns the data.) Tj ET Q
+q 0.5 0.5 0.5 rg 0.75 w 48.0 36 m 547.28 36 l S BT /F1 8 Tf 48.0 24 Td (AURA LUXE E-Commerce Architecture Report  |  Page 2 of 6) Tj ET Q
+
+endstream
+endobj
+7 0 obj
+<< /Length 4879 >>
+stream
+q 0.06 0.09 0.16 rg BT /F2 20 Tf 48.00 781.89 Td (2. HTML & CSS Fundamentals \(Viva Q&A\)) Tj ET Q
+q 0.1 0.1 0.1 RG 1.5 w 48.00 767.89 m 547.28 767.89 l S Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 749.89 Td (Q1: Why did you use HTML5 semantic tags instead of only <div> tags?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 736.89 Td (Semantic tags like <header>, <nav>, <main>, <section>, <aside>, and <footer> clearly describe what each) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 724.39 Td (part of the page does. For example, in index.html, <header> holds the top bar, <main> holds the product) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 711.89 Td (catalog, and <aside id='cartDrawer'> holds the sliding shopping bag. This helps browsers, search engines) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 699.39 Td (\(SEO\), and screen readers understand the page.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 680.89 Td (Q2: What is the difference between id and class in HTML/CSS?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 667.89 Td (An 'id' must be unique for one single element on the page \(for example id='productsGrid' or id='cartBadge') Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 655.39 Td (in index.html\), so JavaScript can quickly target it with document.getElementById\(\). A 'class' can be reused) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 642.89 Td (on many elements \(for example class='product-card' or class='btn-primary' in css/style.css\) to apply the) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 630.39 Td (same styling to all of them.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 611.89 Td (Q3: What does <meta name='viewport' ...> do at the top of every HTML file?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 598.89 Td (It tells mobile and tablet browsers to match the screen width and set zoom to 1.0. Without it, a phone) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 586.39 Td (browser shrinks the whole desktop layout into a tiny unreadable page.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 567.89 Td (Q4: How did you make the product grid responsive for mobile and desktop in css/style.css?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 554.89 Td (We used CSS Grid with 'grid-template-columns: repeat\(auto-fill, minmax\(280px, 1fr\)\)'. This tells the) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 542.39 Td (browser: fit as many 280px cards per row as possible, and automatically wrap extra cards onto the next row) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 529.89 Td (on smaller screens.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 511.39 Td (Q5: What is the difference between Flexbox and CSS Grid in your project?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 498.39 Td (Flexbox is 1-dimensional \(one row or one column\), so we used it for the navbar, cart item rows, and button) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 485.89 Td (groups. CSS Grid is 2-dimensional \(rows and columns together\), so we used it for the product catalog) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 473.39 Td (\(.products-grid\) and checkout layout \(.checkout-grid\).) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 454.89 Td (Q6: Why did you put colors inside :root { ... } in css/style.css?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 441.89 Td (:root stores CSS Custom Properties \(variables\) like --bg-secondary: #fbfaf8 and --accent-gold: #c5a880. If) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 429.39 Td (we want to change the gold color across the whole website, we only edit that one line in :root instead of) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 416.89 Td (searching through hundreds of lines of CSS.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 398.39 Td (Q7: How is the frosted-glass top navbar effect created?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 385.39 Td (In css/style.css \(.site-header\), we combined a semi-transparent background \(--bg-glass:) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 372.89 Td (rgba\(255,255,255,0.88\)\) with 'backdrop-filter: blur\(14px\)' and 'position: sticky; top: 0;' so the header) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 360.39 Td (stays at the top and softly blurs content scrolling behind it.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 341.89 Td (Q8: How does the Print Receipt button work on order-success.html?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 328.89 Td (In order-success.html, there is an '@media print' CSS rule that hides buttons and headers \(.no-print\) and) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 316.39 Td (prints only the receipt card \(.success-container\) cleanly when window.print\(\) is called.) Tj ET Q
+q 0.5 0.5 0.5 rg 0.75 w 48.0 36 m 547.28 36 l S BT /F1 8 Tf 48.0 24 Td (AURA LUXE E-Commerce Architecture Report  |  Page 3 of 6) Tj ET Q
+
+endstream
+endobj
+8 0 obj
+<< /Length 5265 >>
+stream
+q 0.06 0.09 0.16 rg BT /F2 20 Tf 48.00 781.89 Td (3. JavaScript & Interactive Features \(Viva Q&A\)) Tj ET Q
+q 0.1 0.1 0.1 RG 1.5 w 48.00 767.89 m 547.28 767.89 l S Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 749.89 Td (Q9: Where does the storefront load products when index.html opens?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 736.89 Td (At the bottom of js/app.js, DOMContentLoaded calls Store.init\(\). That calls Store.fetchCategories\(\) and) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 724.39 Td (Store.fetchProducts\(\), which use fetch\(\) to request JSON from api/categories.php and api/products.php, and) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 711.89 Td (then Store.renderProducts\(\) builds the HTML cards inside #productsGrid.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 693.39 Td (Q10: What is fetch\(\) and async / await in js/app.js?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 680.39 Td (fetch\(\) sends an HTTP request to our PHP backend in the background without reloading the webpage. 'async') Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 667.89 Td (marks a function as asynchronous, and 'await' pauses that function until the server responds, keeping the) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 655.39 Td (UI smooth and readable.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 636.89 Td (Q11: How does live search work, and what is debouncing in handleSearch\(\)?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 623.89 Td (In index.html, the search input has oninput='Store.handleSearch\(this.value\)'. Instead of calling the PHP) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 611.39 Td (API on every single keystroke, handleSearch\(\) in js/app.js uses setTimeout\(..., 280\) and clearTimeout\(\). It) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 598.89 Td (waits 280 milliseconds after the user stops typing before sending one clean request to api/products.php.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 580.39 Td (Q12: How does the Shopping Bag \(Cart\) remember items across pages and page reloads?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 567.39 Td (The cart array is saved in the browser's localStorage under the key 'aura_cart' using) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 554.89 Td (JSON.stringify\(this.cart\) inside saveCartToStorage\(\) in js/app.js. When you move to checkout.html,) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 542.39 Td (js/checkout.js reads localStorage.getItem\('aura_cart'\) and converts it back with JSON.parse\(\).) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 523.89 Td (Q13: What is the difference between localStorage and sessionStorage in your project?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 510.89 Td (localStorage stays saved in the browser even if you close the tab or restart the browser \(used for) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 498.39 Td ('aura_cart' and 'aura_pending_orders'\). sessionStorage is temporary for the current browser tab only \(used) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 485.89 Td (for 'aura_last_order' to show the receipt immediately on order-success.html\).) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 467.39 Td (Q14: How does the Free Shipping progress bar in the cart drawer work?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 454.39 Td (In renderCartItems\(\) inside js/app.js, we calculate the subtotal and compare it against $150.00. The) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 441.89 Td (percentage \(subtotal / 150 * 100, capped at 100%\) sets the CSS width of #shippingMeterFill, and) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 429.39 Td (checkout.php applies $0 shipping if subtotal >= 150, else $15.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 410.89 Td (Q15: How does the Open Image Library API feature work?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 397.89 Td (In js/image-api.js \(OpenImageAPI.search\), typing a keyword like 'watch' or 'bag' queries our PHP proxy) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 385.39 Td (api/image_search.php, and can also fall back to the public DummyJSON API \(dummyjson.com/products/search\) or) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 372.89 Td (curated Unsplash CDN URLs. In admin.html and Quick View, clicking an image updates the image URL) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 360.39 Td (immediately.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 341.89 Td (Q16: What happens if PHP or MySQL is offline when someone opens index.html?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 328.89 Td (In js/app.js, if fetch\('api/products.php'\) fails, Store.filterClientFallback\(\) runs on a built-in fallback) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 316.39 Td (catalog so products, search, categories, and cart still work. And in js/checkout.js, if an order is placed) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 303.89 Td (while MySQL is offline, it saves in 'aura_pending_orders' and auto-syncs to XAMPP MySQL when MySQL comes) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 291.39 Td (back online.) Tj ET Q
+q 0.5 0.5 0.5 rg 0.75 w 48.0 36 m 547.28 36 l S BT /F1 8 Tf 48.0 24 Td (AURA LUXE E-Commerce Architecture Report  |  Page 4 of 6) Tj ET Q
+
+endstream
+endobj
+9 0 obj
+<< /Length 4872 >>
+stream
+q 0.06 0.09 0.16 rg BT /F2 20 Tf 48.00 781.89 Td (4. MySQL Database, Connection & Where 'id' Comes From) Tj ET Q
+q 0.1 0.1 0.1 RG 1.5 w 48.00 767.89 m 547.28 767.89 l S Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 749.89 Td (Q17: How does PHP connect to the XAMPP MySQL database? \(Which file?\)) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 736.89 Td (In config/db.php, the function getDBConnection\(\) uses PDO \(PHP Data Objects\). It connects to host) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 724.39 Td ('127.0.0.1', port '3306', database 'ecommerce_store', username 'root', and blank password '' \(standard) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 711.89 Td (XAMPP defaults\).) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 693.39 Td (Q18: Why did you use PDO instead of mysqli?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 680.39 Td (PDO supports 12+ databases \(not just MySQL\), has clean try-catch error handling with PDOException, and) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 667.89 Td (supports secure Prepared Statements with both '?' and ':name' placeholders.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 649.39 Td (Q19: Where does the 'id' column come from in your tables? Do we type it manually?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 636.39 Td (No! In database/schema.sql and config/db.php, every table's 'id' column is defined as 'id INT) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 623.89 Td (AUTO_INCREMENT PRIMARY KEY'. MySQL automatically generates 1, 2, 3... every time a new row is inserted. We) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 611.39 Td (never pass 'id' manually in INSERT queries.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 592.89 Td (Q20: How does PHP know the newly created order 'id' to save order_items?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 579.89 Td (Right after inserting the row into the 'orders' table in api/checkout.php, PHP calls '$orderId =) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 567.39 Td (\(int\)$pdo->lastInsertId\(\);'. MySQL returns the exact auto-generated ID of that new order, and PHP uses) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 554.89 Td ($orderId as the foreign key when inserting each item into 'order_items'.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 536.39 Td (Q21: What is a Primary Key vs a Foreign Key in your database?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 523.39 Td (A Primary Key \(like 'id' in categories, products, orders\) uniquely identifies every row in its own table. A) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 510.89 Td (Foreign Key links two tables together: for example, 'category_id' in 'products' points to 'categories\(id\)',) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 498.39 Td ('order_id' in 'order_items' points to 'orders\(id\)', and 'product_id' in 'reviews' points to 'products\(id\)'.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 479.89 Td (Q22: What does ON DELETE CASCADE do in schema.sql?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 466.89 Td (If a parent record is deleted \(for example, deleting an order in 'orders' or a category in 'categories'\),) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 454.39 Td (MySQL automatically deletes its child rows in 'order_items' or 'products' so no orphan broken records) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 441.89 Td (remain.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 423.39 Td (Q23: How is the database created automatically without manual phpMyAdmin import?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 410.39 Td (In config/db.php, getDBConnection\(true\) runs 'CREATE DATABASE IF NOT EXISTS ecommerce_store' and then) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 397.89 Td (ensureDatabaseSchema\($pdo\) creates all 6 tables using 'CREATE TABLE IF NOT EXISTS'. If the 'categories') Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 385.39 Td (table has 0 rows, it automatically runs database/seed.sql once. We also have api/setup_db.php for a manual) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 372.89 Td (1-click reset.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 354.39 Td (Q24: Why do you use beginTransaction\(\), commit\(\), and rollBack\(\) in api/checkout.php?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 341.39 Td (Placing an order does 3 database writes: insert into 'orders', insert into 'order_items', and subtract) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 328.89 Td (stock in 'products'. Wrapping them in a transaction ensures all 3 succeed together \(commit\) or, if anything) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 316.39 Td (fails, all 3 are undone \(rollBack\) so you never get half-saved orders.) Tj ET Q
+q 0.5 0.5 0.5 rg 0.75 w 48.0 36 m 547.28 36 l S BT /F1 8 Tf 48.0 24 Td (AURA LUXE E-Commerce Architecture Report  |  Page 5 of 6) Tj ET Q
+
+endstream
+endobj
+10 0 obj
+<< /Length 5093 >>
+stream
+q 0.06 0.09 0.16 rg BT /F2 20 Tf 48.00 781.89 Td (5. REST API, Data Flow & Security \(Viva Q&A\)) Tj ET Q
+q 0.1 0.1 0.1 RG 1.5 w 48.00 767.89 m 547.28 767.89 l S Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 749.89 Td (Q25: What is an API and how are your PHP API files organized?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 736.89 Td (An API \(Application Programming Interface\) is the bridge between our frontend \(HTML/JS\) and database) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 724.39 Td (\(MySQL\). All our API endpoints live inside the 'api/' folder: products.php, categories.php, coupons.php,) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 711.89 Td (checkout.php, orders.php, status.php, setup_db.php, and image_search.php. Each returns structured JSON.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 693.39 Td (Q26: How does PHP receive JSON data sent by JavaScript fetch\(\) in checkout.php?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 680.39 Td (In js/checkout.js, fetch\(\) sends JSON in the request body with header 'Content-Type: application/json'. In) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 667.89 Td (PHP \(api/checkout.php\), we read raw body data using "file_get_contents\('php://input'\)" and convert it into) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 655.39 Td (a PHP array using "json_decode\(..., true\)".) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 636.89 Td (Q27: How does PHP send data back to JavaScript?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 623.89 Td (In config/db.php, our helper sendJsonResponse\($data, $statusCode\) sets the HTTP status code \(like 200 OK,) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 611.39 Td (201 Created, 400 Bad Request, 404 Not Found\), sets the header 'Content-Type: application/json', and prints) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 598.89 Td (json_encode\($data\).) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 580.39 Td (Q28: What is SQL Injection and how did you prevent it?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 567.39 Td (SQL Injection happens when a user types SQL code \(like ' OR 1=1\) into a search box or form and the server) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 554.89 Td (runs it directly. We prevented it everywhere by using PDO Prepared Statements \($pdo->prepare\('... WHERE id) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 542.39 Td (= ?'\) and $stmt->execute\([$id]\)\), where user input is treated strictly as text data, never SQL commands.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 523.89 Td (Q29: How does coupon validation work securely?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 510.89 Td (When the user clicks Apply on checkout.html, js/checkout.js sends the code and subtotal to api/coupons.php.) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 498.39 Td (Even more importantly, when the order is submitted to api/checkout.php, the server re-checks the coupon and) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 485.89 Td (recalculates subtotal, discount, shipping fee, and total on the PHP backend so nobody can fake a $0 price) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 473.39 Td (in browser DevTools!) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 454.89 Td (Q30: How does product stock get updated when someone buys an item?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 441.89 Td (Inside the transaction in api/checkout.php, for every purchased item, PHP runs: 'UPDATE products SET stock) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 429.39 Td (= GREATEST\(0, stock - ?\) WHERE id = ?'. GREATEST\(0, ...\) prevents stock from ever going negative.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 410.89 Td (Q31: How does the Admin page \(admin.html\) update order status in MySQL?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 397.89 Td (In admin.html, loadAdminOrders\(\) fetches all orders from api/orders.php \(which joins each order with its) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 385.39 Td (order_items\). Changing the status dropdown calls updateOrderStatus\(\), which sends a POST JSON request) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 372.89 Td (\({order_id, order_status}\) to api/orders.php, running an UPDATE orders SET order_status = ? WHERE id = ?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 360.39 Td (query.) Tj ET Q
+q 0.06 0.25 0.5 rg BT /F2 9.5 Tf 48.00 341.89 Td (Q32: How were you able to open admin.html from another desktop on the same Wi-Fi?) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 328.89 Td (By default, '127.0.0.1:8000' only listens on the same PC. Starting PHP with '0.0.0.0:8000' tells the server) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 316.39 Td (to listen on all network adapters, so another computer on the same LAN/Wi-Fi can open) Tj ET Q
+q 0.22 0.26 0.32 rg BT /F1 9.0 Tf 62.00 303.89 Td (http://<This-PC-IP>:8000/admin.html and read/write the same XAMPP MySQL database.) Tj ET Q
+q 0.5 0.5 0.5 rg 0.75 w 48.0 36 m 547.28 36 l S BT /F1 8 Tf 48.0 24 Td (AURA LUXE E-Commerce Architecture Report  |  Page 6 of 6) Tj ET Q
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 595.28 841.89] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 595.28 841.89] /Contents 6 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 595.28 841.89] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 595.28 841.89] /Contents 9 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> >>
+endobj
+16 0 obj
+<< /Type /Page /Parent 11 0 R /MediaBox [0 0 595.28 841.89] /Contents 10 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> >>
+endobj
+17 0 obj
+<< /Type /Pages /Kids [11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R] /Count 6 >>
+endobj
+18 0 obj
+<< /Type /Catalog /Pages 17 0 R >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000228 00000 n 
+0000000301 00000 n 
+0000003002 00000 n 
+0000008511 00000 n 
+0000013442 00000 n 
+0000018759 00000 n 
+0000023683 00000 n 
+0000028829 00000 n 
+0000028993 00000 n 
+0000029157 00000 n 
+0000029321 00000 n 
+0000029485 00000 n 
+0000029649 00000 n 
+0000029814 00000 n 
+0000029908 00000 n 
+trailer
+<< /Size 19 /Root 18 0 R >>
+startxref
+29959
+%%EOF
